@@ -1,0 +1,81 @@
+== 27 Jan 2020 ==
+=== Dark Mode ===
+* Global dark mode has been added and is available under a new settings category, 'Display'.
+
+=== SAD Mode ===
+* Simple, yet Advanced Display Mode (SAD Mode) has been added.
+* SAD Mode maximises the map display with only sufficient controls and information displayed.
+* Plot mode is integrated into SAD mode.
+* Manual arena update is not available in SAD mode.
+* SAD Mode can be toggled under the settings category, 'Display'.
+* SAD Mode is designed for advanced users who knows the app inside out.
+
+=== Improvements ===
+* Start point and waypoint may now be plotted regardless of obstacles plotting.
+* Timestamp has been added to individual messages in the message log.
+* The settings category, String Commands, has been renamed to Robot Communications.
+* Arena update mode toggle has been moved under Robot Communications.
+* Robot direction can now be switched while holding down a D-Pad button and swiping into the area of another button. (Ex. hold down Forward button --> swipe to Right button)
+
+=== Bug Fixes ===
+* Fixed an issue where the message log does not automatically scroll to the latest message.
+* Arena update mode is now properly restored after exiting SAD mode.
+<br/>
+
+== 26 Jan 2020 ==
+=== Robot Control: Swipe ===
+* Swipe controls have been added. Robot control can now be toggled between D-Pad and swipe controls.
+* The swipe controls take the place of the D-Pad when toggled.
+* Movement direction is relative to the origin of the swipe pad.
+
+=== Interactive Grid Map ===
+* Robot start point can now be plotted by long pressing on any grid on the grid map.
+* Waypoint can now be plotted by double-tapping on an empty grid on the grid map.
+* Arena and timer can now be reset by swiping horizontally on the grid map, except in plot mode (see below).
+
+=== Plot Mode ===
+* Experimental plot mode has been added.
+* Plot mode enlarges the grid map to allow for easier plotting of points and obstacles.
+* Obstacles may only be plotted and removed in plot mode.
+* When in plot mode, swiping horizontally on the grid map triggers an undo (left) or a redo (right) operation.
+* Undo/redo is only available for obstacle plotting.
+* Undo/redo action list is cleared when exiting plot mode.
+
+=== Improvements ===
+* Bluetooth-related operations have been moved to a dedicated settings screen.
+* String commands and custom button settings have been moved to the dedicated settings screen.
+
+=== Bug Fixes ===
+* Fixed an issue where floating action buttons were disappearing when they are supposed to appear and vice versa.
+* Fixed an issue where the Bluetooth discovery toggle is not working as intended.
+* Fixed an issue where the last connected (or attempted to connect to) device is displayed as connected even if there is no ongoing connection.
+<br/>
+
+== 25 Jan 2020 ==
+=== Robot Information ===
+* Displays of various information about the robot has been added.
+
+=== Robot Controls ===
+* A D-Pad has been added to control the robot.
+
+=== Image ID Display ===
+* Image IDs may now be displayed on the grid map by sending in the following string:
+<pre>#imageposition::x, y, id</pre>
+
+=== Start / Waypoint Plotting ===
+* Robot start point and fastest path waypoint can now be plotted on the grid map.
+
+=== Message Log ===
+* A log of text exchanges between the app and the remote device has been added.
+
+=== Improvements ===
+* The user interface has been significantly reworked.
+* Bluetooth connections are now managed on the application level. 
+* Bluetooth connections should last throughout the lifecycle of the app, even in the background.
+<br/>
+
+== 24 Jan 2020 ==
+=== Bug Fixes ===
+* Fixed an issue where the Bluetooth socket automatically disconnects after an outbound connection is successful.
+* Added callback capabilities to all Bluetooth modules.
+<br/>

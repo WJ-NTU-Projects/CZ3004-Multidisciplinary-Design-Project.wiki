@@ -1,0 +1,66 @@
+== Robot Position and Movement ==
+=== Bluetooth Connected ===
+The position of the robot is synchronised with the Raspberry Pi. If no response is received regarding the position when a move command is issued, the robot will not move on the grid.
+
+=== Offline ===
+The position of the robot changes whenever a move command is issued.
+
+<br/>
+
+== Robot Start Point ==
+Long press on any grid to move the robot start point to that grid. Note that the starting point occupies a 3x3 space. The start point is not removable from the grid.
+
+A message is broadcasted via Bluetooth when the start point changes.
+<pre>
+ #startposition::x, y
+</pre>
+{|
+| x || x-coordinate of the start point
+|-
+| y || y-coordinate of the start point
+|}
+
+<br/>
+
+== Way Point ==
+Double-tap on an empty grid to plot a waypoint in that grid. Any waypoint plotted previously will be removed and replaced by the new waypoint on the grid. 
+
+Double-tapping on a plotted waypoint removes that waypoint with no replacement.
+
+A message is broadcasted via Bluetooth when the way point changes.
+<pre>
+ #waypoint::x, y
+</pre>
+{|
+| x || x-coordinate of the way point
+|-
+| y || y-coordinate of the way point
+|}
+<br/>
+
+== Obstacles ==
+Plot or remove function must be triggered using the provided buttons. Single-tap on individual grids to plot or remove.
+
+=== Normal Mode ===
+* Must be in plot mode.
+
+<br/>
+
+== Reset Arena and Timer ==
+When not plotting or removing obstacles, swipe left or right on the grid map to reset the arena and timer. A pop-up prompt will be displayed before the operation.
+
+<br/>
+
+== Refresh Arena ==
+=== Auto Update Mode ===
+The arena is refreshed whenever the Raspberry Pi sends over any arena information. No user action is necessary.
+
+=== Manual Update Mode ===
+Swipe down on the grid map to refresh the arena.
+
+<br/>
+
+== Undo / Redo Action (Obstacles only) ==
+When plotting or removing obstacles, swipe left or right on the grid map to undo or redo the last action (can be chained). Note that the action list is reset when exiting plot mode (normal mode) or when turning off plotting functions (SAD mode).
+
+<br/>

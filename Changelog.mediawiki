@@ -12,6 +12,7 @@
 
 === Improvements ===
 * Start point and waypoint may now be plotted regardless of obstacles plotting.
+* Plotted waypoint may now be removed by double-tapping on the occupied grid.
 * Timestamp has been added to individual messages in the message log.
 * The settings category, String Commands, has been renamed to Robot Communications.
 * Arena update mode toggle has been moved under Robot Communications.

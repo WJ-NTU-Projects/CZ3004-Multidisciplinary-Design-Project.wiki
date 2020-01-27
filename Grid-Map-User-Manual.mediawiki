@@ -41,7 +41,7 @@ A message is broadcasted via Bluetooth when the way point changes.
 == Obstacles ==
 Plot or remove function must be triggered using the provided buttons. Single-tap on individual grids to plot or remove once the respective functions have been activated.
 
-=== Normal Mode ===
+=== Normal Display Mode ===
 * Must be in plot mode.
 
 <br/>

@@ -4,26 +4,25 @@ The position of the robot is synchronised with the Raspberry Pi. If no response 
 
 === Offline ===
 The position of the robot changes whenever a move command is issued.
-
 <br/>
 
-== Robot Start Point ==
-Long press on any grid to move the robot start point to that grid. Note that the starting point occupies a 3x3 space. The start point is not removable from the grid.
+== Robot Start / Goal Point ==
+Long press on any grid to plot the robot start/goal point to that grid. Note that the start/goal point occupies a 3x3 space and are not removable from the grid.
 
-A message is broadcasted via Bluetooth when the start point changes.
+A message is broadcasted via Bluetooth when either of the points changes.
 <pre>
  #startposition::x, y
+ #goalposition::x, y
 </pre>
 {|
-| x || x-coordinate of the start point
+| x || x-coordinate of the point
 |-
-| y || y-coordinate of the start point
+| y || y-coordinate of the point
 |}
-
 <br/>
 
-== Way Point ==
-Double-tap on an empty grid to plot a waypoint in that grid. Any waypoint plotted previously will be removed and replaced by the new waypoint on the grid. 
+== Waypoint ==
+Double-tap on an empty grid to plot a waypoint in that grid. Any waypoint plotted previously will be removed and replaced by the new waypoint on the grid. Waypoint occupies a 3x3 space on the grid map. Plotting of waypoint is disabled when plotting or removing obstacles.
 
 Double-tapping on a plotted waypoint removes that waypoint with no replacement.
 
@@ -43,12 +42,10 @@ Plot or remove function must be triggered using the provided buttons. Single-tap
 
 === Normal Display Mode ===
 * Must be in plot mode.
-
 <br/>
 
 == Reset Arena and Timer ==
 When not plotting or removing obstacles, swipe left or right on the grid map to reset the arena and timer. A pop-up prompt will be displayed before the operation.
-
 <br/>
 
 == Refresh Arena ==
@@ -57,7 +54,6 @@ The arena is refreshed whenever the Raspberry Pi sends over any arena informatio
 
 === Manual Update Mode ===
 Swipe down on the grid map to refresh the arena.
-
 <br/>
 
 == Undo / Redo Action (Obstacles only) ==

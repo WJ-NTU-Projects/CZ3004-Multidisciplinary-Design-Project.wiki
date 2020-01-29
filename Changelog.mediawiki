@@ -1,3 +1,17 @@
+== 30 Jan 2020 ==
+=== Goal Point ===
+* Goal point can now be plotted by long pressing on any grid on the grid map.
+* When a long-press is triggered, a prompt will now ask if a start point or goal point should be plotted.
+
+=== Improvements ===
+* Waypoint now occupies a 3x3 space on the grid map.
+* Waypoints may no longer be plotted when plotting or removing obstacles to prevent mis-plots.
+* Bluetooth connection status is no longer reflected under the 'Status' data card.
+* The robot indicator now changes colour based on the Bluetooth connection status.
+** Connected: Green
+** Disconnected: Black
+<br/>
+
 == 27 Jan 2020 ==
 === Dark Mode ===
 * Global dark mode has been added and is available under a new settings category, 'Display'.

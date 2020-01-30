@@ -3,6 +3,11 @@
 * Goal point can now be plotted by long pressing on any grid on the grid map.
 * When a long-press is triggered, a prompt will now ask if a start point or goal point should be plotted.
 
+=== Map Saving ===
+* Current grid map layout can now be saved in a single save slot (overwritable).
+* Loading a saved map overwrites any current grid layout.
+* Maps are loaded in unexplored state (obstacles will be hidden).
+
 === Improvements ===
 * Waypoint now occupies a 3x3 space on the grid map.
 * Waypoints may no longer be plotted when plotting or removing obstacles to prevent mis-plots.
@@ -10,6 +15,8 @@
 * The robot indicator now changes colour based on the Bluetooth connection status.
 ** Connected: Green
 ** Disconnected: Black
+* Starting Fastest Path mode will fail if there is no waypoint plotted.
+* 'Display' settings category is now 'Experimental'.
 <br/>
 
 == 27 Jan 2020 ==

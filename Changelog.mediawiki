@@ -1,3 +1,13 @@
+== 02 Feb 2020 ==
+=== Improvements / Changes ===
+* Reverted 'Experimental' settings category to 'Display'.
+* All experimental functionalities have been removed.
+* Initial support for simulation features.
+* Streamlined robot controls for simulation.
+
+=== Bug Fixes ===
+* Maps now load correctly based on 'Using AMDTool' setting.
+
 == 30 Jan 2020 ==
 === Goal Point ===
 * Goal point can now be plotted by long pressing on any grid on the grid map.
@@ -59,7 +69,7 @@
 * Experimental plot mode has been added.
 * Plot mode enlarges the grid map to allow for easier plotting of points and obstacles.
 * Obstacles may only be plotted and removed in plot mode.
-* When in plot mode, swiping horizontally on the grid map triggers an undo (left) or a redo (right) operation.
+* When in plot mode, swiping horizontally on the grid map triggers an undo (swipe left) or a redo (swipe right) operation.
 * Undo/redo is only available for obstacle plotting.
 * Undo/redo action list is cleared when exiting plot mode.
 

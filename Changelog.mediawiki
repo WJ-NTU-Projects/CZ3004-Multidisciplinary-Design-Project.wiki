@@ -1,3 +1,42 @@
+== 07 Feb 2020 ==
+=== Map Saving 2.0 ===
+* Multiple maps can now be saved.
+* Saved maps now remember the positions of the start point, waypoint and goal point.
+
+=== Simulation Mode ++ ===
+* Robot movement speed can now be dynamically set when in Simulation Mode.
+* Movement speed ranges from 1-10 (1000ms - 100ms per action, with some unavoidable feedback delays).
+* Swipe up/down on the grid map to increase/decrease speed by 1 level respectively.
+* Auto-update is now forced in Simulation Mode.
+
+=== Phone Layout Support ===
+* Phone layouts are now supported, albeit with some watered down features.
+* D-Pad controls are not available for phones.
+* Message display is limited to five lines.
+* Significantly smaller arena grid map.
+
+=== Minor Improvements / Changes ===
+* Base UI has been slightly reworked.
+* All settings have been replaced by a Settings toolbar for easier access.
+* Optimised robot movements (interrupt-based instead of loops).
+* Start and goal points are now persistent across app restarts.
+* Obstacle plotting functionalities have been slightly changed.
+* Obstacle plotting interaction changed from single-tap to double-tap.
+* Obstacle removal changed from separate function to double-tap (on plotted obstacles).
+* Reset Arena no longer clears obstacles. It only resets the explored status of every grid.
+* Clear Arena has been added, replacing the previous functionalities of Reset Arena.
+* Updated robot display image.
+* Added display images for start point, waypoint and goal point.
+
+=== Removal ===
+* Removed SAD mode due to UI rework.
+* Removed Plot Mode due to UI rework.
+* Removed 8-direction support (probably never going to need it).
+
+=== Bug Fixes ===
+* Fixed an app crash related to AMDTool (going from 270 facing to 0 facing).
+<br/>
+
 == 02 Feb 2020 ==
 === Improvements / Changes ===
 * Reverted 'Experimental' settings category to 'Display'.
@@ -17,7 +56,7 @@
 === Map Saving ===
 * Current grid map layout can now be saved in a single save slot (overwritable).
 * Loading a saved map overwrites any current grid layout.
-* Maps are loaded in unexplored state (obstacles will be hidden).
+* Maps are loaded in the unexplored state (obstacles will be hidden).
 
 === Improvements ===
 * Waypoint now occupies a 3x3 space on the grid map.
@@ -37,7 +76,7 @@
 === SAD Mode ===
 * Simple, yet Advanced Display Mode (SAD Mode) has been added.
 * SAD Mode maximises the map display with only sufficient controls and information displayed.
-* Plot mode is integrated into SAD mode.
+* Plot mode is integrated into the SAD mode.
 * Manual arena update is not available in SAD mode.
 * SAD Mode can be toggled under the settings category, 'Display'.
 * SAD Mode is designed for advanced users who knows the app inside out.

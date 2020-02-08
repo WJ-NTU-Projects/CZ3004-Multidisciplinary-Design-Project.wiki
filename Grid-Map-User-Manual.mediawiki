@@ -41,10 +41,6 @@ A message is broadcasted via Bluetooth when the way point changes.
 Plot or remove function must be triggered using the Plot Obstacle button. Double-tap on empty grids to plot obstacles. Double-tap on plotted obstacles to remove them.
 <br/><br/>
 
-== Reset Arena and Timer ==
-When not plotting or removing obstacles, swipe left on the grid map to reset the arena and timer. A pop-up prompt will be displayed before the operation.
-<br/><br/>
-
 == Refresh Arena ==
 === Auto Update Mode ===
 The arena is refreshed whenever the Raspberry Pi sends over any arena information. No user action is necessary.

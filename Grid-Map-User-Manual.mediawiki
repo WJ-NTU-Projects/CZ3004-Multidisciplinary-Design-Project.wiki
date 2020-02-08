@@ -4,7 +4,7 @@ The position of the robot is synchronised with the Raspberry Pi. If no response 
 
 === Offline ===
 The position of the robot changes whenever a move command is issued.
-<br/>
+<br/><br/>
 
 == Robot Start / Goal Point ==
 Long press on any grid to plot the robot start/goal point to that grid. Note that the start/goal point occupies a 3x3 space and are not removable from the grid.
@@ -39,11 +39,11 @@ A message is broadcasted via Bluetooth when the way point changes.
 
 == Obstacles ==
 Plot or remove function must be triggered using the Plot Obstacle button. Double-tap on empty grids to plot obstacles. Double-tap on plotted obstacles to remove them.
-<br/>
+<br/><br/>
 
 == Reset Arena and Timer ==
 When not plotting or removing obstacles, swipe left on the grid map to reset the arena and timer. A pop-up prompt will be displayed before the operation.
-<br/>
+<br/><br/>
 
 == Refresh Arena ==
 === Auto Update Mode ===
@@ -51,7 +51,7 @@ The arena is refreshed whenever the Raspberry Pi sends over any arena informatio
 
 === Manual Update Mode ===
 Swipe down on the grid map to refresh the arena.
-<br/>
+<br/><br/>
 
 == Undo / Redo Action (Obstacles only) ==
 When plotting or removing obstacles, swipe left or right on the grid map to undo or redo the last action (can be chained). Note that the action list is reset when exiting plot mode (normal mode) or when turning off plotting functions (SAD mode).

@@ -1,3 +1,26 @@
+== 08 Feb 2020 ==
+=== Tilt Sensing Movement ===
+* The robot may now be moved using the device's accelerometer (tilt sensing). 
+* From a holding position, tilt forward or backwards, or rotate left or right to move the robot.
+* The D-Pad is disabled while tilt sensing is active.
+* Tilt sensing is automatically turned off when starting a simulation and must be turned back on manually after simulation ends.
+
+=== Additions ===
+* Added D-Pad for phones.
+
+=== Minor Improvements / Changes ===
+* Minor UI changes.
+* Improved responsiveness of D-Pad.
+* Robot movements changed from discrete to continuous (test).
+* Tweaked search algorithm to be more reliable.
+* Reset Arena interaction changed from grid swipe to button.
+* Plot Path interaction changed from grid swipe to button.
+
+=== Removal ===
+* Settings toolbar has been removed. 
+* Swipe movement has been removed.
+</br>
+
 == 07 Feb 2020 ==
 === Map Saving 2.0 ===
 * Multiple maps can now be saved.

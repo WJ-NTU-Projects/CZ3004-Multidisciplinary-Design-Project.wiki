@@ -19,7 +19,7 @@
 === Removal ===
 * Settings toolbar has been removed. 
 * Swipe movement has been removed.
-</br>
+<br/>
 
 == 07 Feb 2020 ==
 === Map Saving 2.0 ===

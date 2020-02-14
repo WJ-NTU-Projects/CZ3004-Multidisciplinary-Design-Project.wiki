@@ -1,3 +1,12 @@
+== 14 Feb 2020 ==
+=== Minor Improvements / Changes ===
+* Identifiers for Receive is now customisable.
+* Consolidated settings.
+* Reset Arena replaced with Toggle Visibility (Explored / Unknown).
+* Added support for descriptor and image viewing.
+* Descriptors can now be viewed using the new Info button.
+* Images view is WIP.
+
 == 08 Feb 2020 ==
 === Tilt Sensing Movement ===
 * The robot may now be moved using the device's accelerometer (tilt sensing). 

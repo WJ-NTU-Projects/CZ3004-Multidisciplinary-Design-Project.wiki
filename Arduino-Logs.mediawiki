@@ -1,0 +1,8 @@
+== 17 Feb 2020 ==
+* Movement using 2 PID controllers instead, pegging to a target RPM.
+** Need to take note of speed discrepancy at the start (PID will set same speed since both RPM = 0).
+* Factored in acceleration/deceleration of ~5cm or 149 waves.
+* Distance travelling test.
+* Stop before obstacles at 15cm / 5cm test.
+* Hacked long-range IR to detect obstacles 10cm away (ONLY VERY BRIEF MOMENTS).
+* Evasive manoeuvres??????????

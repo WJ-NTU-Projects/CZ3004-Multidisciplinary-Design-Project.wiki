@@ -3,7 +3,6 @@
 * Identifiers for Receive is now customisable.
 * Consolidated settings.
 * Reset Arena replaced with Toggle Visibility (Explored / Unknown).
-* Added support for descriptor and image viewing.
 * Descriptors can now be viewed using the new Info button.
 * Images view is WIP.
 

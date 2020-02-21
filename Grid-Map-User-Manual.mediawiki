@@ -50,5 +50,5 @@ Swipe down on the grid map to refresh the arena.
 <br/><br/>
 
 == Undo / Redo Action (Obstacles only) ==
-When plotting or removing obstacles, swipe left or right on the grid map to undo or redo the last action (can be chained). Note that the action list is reset when exiting plot mode (normal mode) or when turning off plotting functions (SAD mode).
+When plotting or removing obstacles, swipe left or right on the grid map to undo or redo the last action (can be chained). The action list is reset when exiting plot mode.
 <br/>

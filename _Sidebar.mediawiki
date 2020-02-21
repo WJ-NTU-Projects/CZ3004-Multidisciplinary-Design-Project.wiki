@@ -1,6 +1,4 @@
 [[Home|Home]]
-
-==== Arduino ====
 [[Arduino References|Arduino References]]
 * [[Arduino: The Basics|The Basics]]
 * [[Arduino: moveProgress()|moveProgress()]]

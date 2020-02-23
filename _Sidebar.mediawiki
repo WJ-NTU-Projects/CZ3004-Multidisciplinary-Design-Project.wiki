@@ -1,7 +1,8 @@
 [[Home|Home]]
+<br/><br/>
+<b>Android</b>
+*[[Android Changelog|Android Changelog]]
+*[[Grid Map User Manual|Android Grid Map Manual]]
 <br/>
-[[Android Changelog|Android Changelog]]
-<br/>
-[[Grid Map User Manual|Android Grid Map Manual]]
-<br/>
-[[Arduino References|Arduino References]]
+<b>Arduino</b>
+*[[Arduino References|Arduino References]]

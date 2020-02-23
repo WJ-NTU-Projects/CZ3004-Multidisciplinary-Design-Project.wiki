@@ -1,6 +1,6 @@
 __NOTOC__
-----
-[[Home|Home]]
+<br/>
+<b>[[Home|Home]]</b>
 ----
 <b>Android</b><br/>
 [[Android Changelog|Changelog]]<br/>

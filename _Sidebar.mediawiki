@@ -2,7 +2,6 @@
 <br/><br/>
 [[Android Changelog|Android Changelog]]
 <br/><br/>
+[[Grid Map User Manual|Android Grid Map Manual]]
+<br/><br/>
 [[Arduino References|Arduino References]]
-* [[Arduino: The Basics|The Basics]]
-* [[Arduino: moveProgress()|moveProgress()]]
-* [[Arduino: move()|move()]]

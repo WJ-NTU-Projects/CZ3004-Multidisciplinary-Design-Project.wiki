@@ -1,4 +1,5 @@
 __NOTOC__
+<br/>
 [[Home|Home]]
 ----
 <b>Android</b><br/>
@@ -7,5 +8,6 @@ __NOTOC__
 ----
 <b>Arduino</b><br/>
 [[Arduino References|References]]
+<br/>
 
 

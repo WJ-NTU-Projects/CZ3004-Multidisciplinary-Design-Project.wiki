@@ -3,7 +3,7 @@ __NOTOC__
 
 ==== Android ====
 * [[Android Changelog|Changelog]]
-* [[Grid Map User Manual|Grid Map User Manual]]
+* [[Grid Map User Manual|Grid Map Manual]]
 
 ==== Arduino ====
 * [[Arduino References|References]]

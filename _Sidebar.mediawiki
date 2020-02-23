@@ -7,6 +7,6 @@ __NOTOC__
 [[Grid Map User Manual|Grid Map Manual]]
 ----
 <b>Arduino</b><br/>
-[[Arduino References|References]]
+[[Arduino Documentations|Documentations]]
 ----
 

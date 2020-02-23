@@ -1,7 +1,1 @@
-Master page for Arduino references. Subpages can be found in the wiki sidebar as well. -->
-
-[[Arduino: The Basics|The Basics]]
-
-=== Functions ===
-[[Arduino: moveProgress()|moveProgress()]]<br/>
-[[Arduino: move()|move()]]
+=== - NEW REFERENCES WIP - ===

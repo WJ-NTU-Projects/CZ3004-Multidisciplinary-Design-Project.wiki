@@ -1,11 +1,11 @@
 __NOTOC__
 [[Home|Home]]
-
-==== Android ====
-* [[Android Changelog|Changelog]]
-* [[Grid Map User Manual|Grid Map Manual]]
-
-==== Arduino ====
-* [[Arduino References|References]]
+----
+<b>Android</b><br/>
+[[Android Changelog|Changelog]]<br/>
+[[Grid Map User Manual|Grid Map Manual]]
+----
+<b>Arduino</b><br/>
+[[Arduino References|References]]
 
 

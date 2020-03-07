@@ -42,7 +42,7 @@ I = I + error
 D = error - previousError
 </pre>
 
-Each of this variable is then multiplied by its respective tuning variable to determine how aggressive the error correction should be:
+Each of this variable is then multiplied by its respective tuning variable to determine how aggressive they are as part of the correction:
 <pre>
 correction = kp * P + ki * I + kd * D
 </pre>

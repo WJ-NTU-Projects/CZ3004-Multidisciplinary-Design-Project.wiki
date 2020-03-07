@@ -1,12 +1,12 @@
 __NOTOC__
 ----
-<b>[[Home|Home]]</b>
+=== [[Home|Home]] ===
 ----
-<b>Android</b><br/>
+=== Android ===
 [[Android Changelog|Changelog]]<br/>
 [[Grid Map User Manual|Grid Map Manual]]
 ----
-<b>Arduino</b><br/>
+=== Arduino ===
 [[Arduino Modules|Modules]]
 * [[Arduino Motor Module|Motor]]
 * [[Arduino PID Module|PID]]

@@ -24,7 +24,7 @@ pid.reset();
 
 ## Voodoo Math
 ### How does it work?
-Distance travelled by a wheel can be derived from the encoder ticks count of that wheel:
+Distance travelled by a wheel can be derived from its motor encoder ticks count:
 <pre>
 Distance travelled by left wheel = encoder ticks left / ticks per millimetre
 Distance travelled by right wheel = encoder ticks right / ticks per millimetre

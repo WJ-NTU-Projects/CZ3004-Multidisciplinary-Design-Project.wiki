@@ -12,4 +12,5 @@ __NOTOC__
 * [[Arduino PID Module|PID]]
 * [[Arduino LPS Module|LPS]]
 * [[Arduino Sensors Module|Sensors]]
+[[Arduino Checklist Guide|Checklist Guide]]
 ----

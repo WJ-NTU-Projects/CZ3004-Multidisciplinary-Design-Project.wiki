@@ -1,4 +1,7 @@
 == 07 Mar 2020 ==
+=== App Repackaging / Test Pruning ===
+* The app has been re-packaged with all test implementations pruned from the APK. 
+
 === Minor Improvements / Changes ===
 * Reaching the waypoint or goal point now colours them as 'Explored' instead of using a unique colour.
 

@@ -1,11 +1,10 @@
-## Move
-### Inputs
+## Inputs
 ```cpp
 int direction : FORWARD(1), REVERSE(2), LEFT(3), RIGHT(4)
 int distance  : Distance in mm (move) or angle in degrees (turn)
 ```
 
-### Logic
+## Logic
 Reset variables for movement.
 ```cpp
 ticksLeft = 0;

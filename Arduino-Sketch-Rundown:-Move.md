@@ -105,7 +105,7 @@ moving = false;
 ---
 If doing exploration, align if possible and send sensor readings to the Algorithms subsystem. 
 
-The moved bit indicates if the robot has moved more than 3cm (the robot may have only moved slightly and e-braked due to algo or sensor faults).
+The moved bit indicates if the robot has moved at least 3cm (the robot may have only moved slightly and e-braked due to algo or sensor faults).
 ```cpp
 if (!fast) {        
     delay(10);

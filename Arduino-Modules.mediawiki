@@ -1,3 +1,3 @@
-* [[Android Motor Module|Motor]] - Motor controls (modification of Pololu's motor shield library)
-* [[Android PID Module|PID]] - PID controller for straight line movement
-* [[Android LPS Module|LPS]] - Local Positioning System for estimating center-point-reference deviation
+* [[Arduino Motor Module|Motor]] - Motor controls (modification of Pololu's motor shield library)
+* [[Arduino PID Module|PID]] - PID controller for straight line movement
+* [[Arduino LPS Module|LPS]] - Local Positioning System for estimating center-point-reference deviation

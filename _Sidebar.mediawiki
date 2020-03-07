@@ -1,15 +1,13 @@
 __NOTOC__
-----
 === [[Home|Home]] ===
-----
+
 === Android ===
 [[Android Changelog|Changelog]]<br/>
 [[Grid Map User Manual|Grid Map Manual]]
-----
+
 === Arduino ===
 [[Arduino Modules|Modules]]
 * [[Arduino Motor Module|Motor]]
 * [[Arduino PID Module|PID]]
 * [[Arduino LPS Module|LPS]]
-----
 

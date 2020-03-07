@@ -1,5 +1,8 @@
 The motor module is a modification of [Pololu's Motor Shield library](https://github.com/pololu/dual-vnh5019-motor-shield) and is interchangeable with the official library. However, function calls in the sketch need to be modified accordingly.
 
+## Dependency
+* digitalWriteFast library for faster modification of motor state
+
 ## Initialisation
 No argument needed for object initialisation.
 ```cpp
@@ -35,6 +38,3 @@ brake();
 brakeLeft();
 brakeRight();
 ```
-
-## Dependency
-* digitalWriteFast library for faster modification of motor state

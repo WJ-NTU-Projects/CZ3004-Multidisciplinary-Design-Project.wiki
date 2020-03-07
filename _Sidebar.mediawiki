@@ -8,5 +8,8 @@ __NOTOC__
 ----
 <b>Arduino</b><br/>
 [[Arduino Modules|Modules]]
+* [[Arduino Motor Module|Motor]]
+* [[Arduino PID Module|PID]]
+* [[Arduino LPS Module|LPS]]
 ----
 

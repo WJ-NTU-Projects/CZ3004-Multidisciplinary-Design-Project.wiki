@@ -1,3 +1,4 @@
-* [[Arduino Motor Module|Motor]] - Motor controls (modification of Pololu's motor shield library)
-* [[Arduino PID Module|PID]] - PID controller for straight line movement
-* [[Arduino LPS Module|LPS]] - Local Positioning System for estimating center-point-reference deviation
+* [[Arduino Motor Module|Motor]] - Motor controls (modification of Pololu's motor shield library).
+* [[Arduino PID Module|PID]] - PID controller for straight line movement.
+* [[Arduino LPS Module|LPS]] - Local Positioning System for estimating center-point-reference deviation.
+* [[Arduino Sensors Module|Sensors]] - Sensors reading and wrapper functions for sensor operations.

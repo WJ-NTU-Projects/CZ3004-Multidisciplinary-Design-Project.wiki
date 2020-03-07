@@ -1,3 +1,12 @@
+== 07 Mar 2020 ==
+=== Minor Improvements / Changes ===
+* Reaching the waypoint or goal point now colours them as 'Explored' instead of using a unique colour.
+
+=== Bug Fixes ===
+* Fixed an issue where messages cannot be sent to the correct destination without constant user intervention.
+* Fixed an issue where the robot position is updated wrongly.
+<br/>
+
 == 14 Feb 2020 ==
 === Minor Improvements / Changes ===
 * Identifiers for Receive is now customisable.
@@ -5,6 +14,7 @@
 * Reset Arena replaced with Toggle Visibility (Explored / Unknown).
 * Descriptors can now be viewed using the new Info button.
 * Images view is WIP.
+<br/>
 
 == 08 Feb 2020 ==
 === Tilt Sensing Movement ===
@@ -182,3 +192,4 @@
 * Fixed an issue where the Bluetooth socket automatically disconnects after an outbound connection is successful.
 * Added callback capabilities to all Bluetooth modules.
 <br/>
+__NOTOC__

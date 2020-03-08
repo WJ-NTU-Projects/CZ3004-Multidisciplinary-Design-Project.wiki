@@ -32,9 +32,7 @@ setSpeed(int speedLeft, int speedRight)
 ```
 
 ## Braking
-Brakes may be applied centrally to both motors or individually to each motor.
+Brakes are applied centrally to both motors.
 ```cpp
 brake();
-brakeLeft();
-brakeRight();
 ```

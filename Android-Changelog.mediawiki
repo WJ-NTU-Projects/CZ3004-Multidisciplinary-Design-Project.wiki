@@ -4,6 +4,7 @@
 * Reconnection will be attempted every 5 seconds, up to 12 times (1 minute total).
 
 === Bug Fixes ===
+* Fixed an issue where the D-Pad becomes unresponsive after issuing one command while Bluetooth is connected.
 * Fixed an issue where the Exploration and Fastest Path modes were not terminating correctly when the respective algorithms have ended on the remote PC.
 <br/>
 

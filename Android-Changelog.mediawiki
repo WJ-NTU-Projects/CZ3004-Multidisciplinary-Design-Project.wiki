@@ -1,4 +1,7 @@
 == 13 Mar 2020 (Final Commit for Week 8) ==
+=== TKL Appreciation ===
+* We love TKL!
+
 === Minor Improvements / Changes ===
 * Obstacle descriptor is now padded to full bytes (76 characters when fully explored).
 

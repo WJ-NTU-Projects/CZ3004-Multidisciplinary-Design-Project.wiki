@@ -1,3 +1,8 @@
+== 13 Mar 2020 (Final Commit for Week 8) ==
+=== Bug Fixes ===
+* Fixed an issue where the robot position may become de-synced while Bluetooth is connected.
+* Fixed an issue where the D-Pad becomes may still become unresponsive after issuing commands while Bluetooth is connected.
+
 == 10 Mar 2020 ==
 === Auto Bluetooth Reconnect ===
 * The app will now attempt to reconnect to the last-connected Bluetooth device when the connection is terminated abruptly.

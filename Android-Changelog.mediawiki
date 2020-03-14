@@ -4,10 +4,12 @@
 
 === Minor Improvements / Changes ===
 * Obstacle descriptor is now padded to full bytes (76 characters when fully explored).
+* Disabled non-essential settings.
+* Buttons essential for leaderboard now have increased clarity.
 
 === Bug Fixes ===
 * Fixed an issue where the robot position may become de-synced while Bluetooth is connected.
-* Fixed an issue where the D-Pad becomes may still become unresponsive after issuing commands while Bluetooth is connected.
+* Fixed an issue where the D-Pad may still become unresponsive after issuing commands while Bluetooth is connected.
 <br/>
 
 == 10 Mar 2020 ==

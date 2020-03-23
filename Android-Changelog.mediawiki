@@ -1,3 +1,24 @@
+== 24 Mar 2020 ==
+=== Minor Improvements / Changes ===
+* Debug messages have been pruned from the message log.
+* Message log now has a limited capacity of 30 messages (most-recent).
+
+=== Bug Fixes ===
+* Fixed an issue where the app would lag out due to messages overflow (see changes above).
+<br/>
+
+== 20 Mar 2020 (Final Commit for Week 9) ==
+=== Disappointment ===
+* Loads and loads of disappointment.
+
+=== Minor Improvements / Changes ===
+* Images are now plotted on the nearest obstacle if the given coordinates do not contain an obstacle.
+
+=== Bug Fixes ===
+* Fixed an issue where image strings may get duplicated when displayed.
+* Fixed an issue where images may overwrite if the given coordinates are the same, or the images are snapped to the same coordinates.
+<br/>
+
 == 13 Mar 2020 (Final Commit for Week 8) ==
 === TKL Appreciation ===
 * We love TKL!

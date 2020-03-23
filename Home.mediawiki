@@ -2,7 +2,5 @@ __NOTOC__
 == Android ==
 ==== [[Android Changelog|Changelog]] ====
 ==== [[Grid Map User Manual|Grid Map Manual]] ====
-
-== Arduino ==
-==== [[Arduino Sketch Rundown|Sketch Rundown]] ====
-==== [[Arduino Modules|Modules]] ====
+<br/>
+https://blogs.ntu.edu.sg/scemdp-1920s2-g16

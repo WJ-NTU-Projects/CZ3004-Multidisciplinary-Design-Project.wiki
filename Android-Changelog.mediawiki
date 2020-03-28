@@ -1,3 +1,12 @@
+== 28 Mar 2020 ==
+* Prep for final commit.
+<br/>
+
+== 27 Mar 2020 (Final Commit for Week 10) ==
+=== Bug Fixes ===
+* Fixed an issue where image strings were not displayed automatically when image processing is complete.
+<br/>
+
 == 24 Mar 2020 ==
 === Minor Improvements / Changes ===
 * Debug messages have been pruned from the message log.

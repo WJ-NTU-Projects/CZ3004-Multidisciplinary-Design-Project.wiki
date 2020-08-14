@@ -6,9 +6,9 @@ The Android application acts as the remote control and “mouth” for the syste
 
 <br/>
 == Connection to Raspberry Pi subsystem ==
-[[https://github.com/101011101001010/MDP/blob/master/Wiki/Android/AndroidBluetooth.png]]
-
 The application achieves its responsibilities via a Bluetooth connection to the Raspberry Pi subsystem to communicate with the other subsystems. The connection is done via Bluetooth socket and is managed by a Bluetooth Controller static class, and may be initiated by the user via a Bluetooth settings UI similar to that built into the Android OS.
+
+[[https://github.com/101011101001010/MDP/blob/master/Wiki/Android/AndroidBluetooth.png]]
 
 <br/>
 === Bluetooth Controller ===
@@ -103,7 +103,7 @@ Each grid on the Arena Display may be interacted with using touch gestures to pe
 |Redo the last action when plotting obstacles
 |}
 
-<sup>1</sup> Plotting of obstacles needs to be enabled manually by entering ‘Plot Mode’ (see [[#User Interface|User Interface]], RHS, 'Toggle Plot Mode' button). This prevents unintended plots due to accidental taps.
+<sup>1</sup> Plotting of obstacles needs to be enabled manually by entering ‘Plot Mode’ (see [[Android#User Interface|User Interface]], RHS, 'Toggle Plot Mode' button). This prevents unintended plots due to accidental taps.
 
 By allowing the display to be interacted with, button space that would have been used for the above actions is now freed up to allow for a bigger Arena Display. A bigger display allows for easier interaction and display clarity, such as checking of coordinates for robot position, plotted images, etc.
 
@@ -124,6 +124,32 @@ The arena display is updated whenever an MDF string or image string is received 
 
 <br/>
 == Remote control for robot operations ==
-'''''Related: [[#Sending messages to various subsystems|Sending messages to various subsystems]]'''''
+'''''Related: [[Android#Sending messages to various subsystems|Sending messages to various subsystems]]'''''
 
 Manual robot operations are performed by sending commands remotely to the Arduino subsystem via the RPi. During leaderboard challenges, the application serves as the sole entry point and is responsible for sending the start signal to the Algorithms subsystem. Commands are sent when corresponding buttons are clicked on the application.
+
+<br/>
+== Runtime-configurable communication parameters ==
+'''''Reference: [https://developer.android.com/training/data-storage/shared-preferences Android shared preferences developer guide]'''''
+
+As the remote control and mouth of the system, the application communicates heavily with other subsystems. However, communication parameters may change from time to time due to requirement changes, eureka moments, previous miscommunications, etc. While code-base changes may be made accordingly, the deployment process is rather time-consuming. 
+
+As such, all communication parameters are saved locally as the application’s shared preferences and referenced whenever necessary and may be configured in the app at runtime.
+
+[[https://github.com/101011101001010/MDP/blob/master/Wiki/Android/AndroidConfig.png]]
+
+<br/>
+== Saving and loading of arena state ==
+'''''Reference: [https://developer.android.com/training/data-storage/room Android Room developer guide]'''''
+
+The current arena state displayed may be saved via MDF string to a local Room database, which may then be restored to the display subsequently. When arena states are restored, the MDF string is sent to the Algorithms subsystem for an update. This expedites test runs where a fully explored arena is required (ex. fastest path) and it allows custom-designed arenas to be saved for future references and testing. 
+
+''It is also the first thing (saving) we do after a leaderboard run in case someone messes up and clear the arena display on the screen '''(grey area)'''.''
+
+The following parameters are saved to preserve the arena state as much as possible:
+
+* Map descriptor
+* Obstacle descriptor
+* Start point (X, Y)
+* Waypoint (X, Y)
+* Goalpoint (X, Y)

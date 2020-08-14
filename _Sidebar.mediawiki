@@ -7,5 +7,4 @@ __NOTOC__
 ==== [[Algorithms|Algorithms]] ====
 ==== [[Android|Android]] ====
 ==== [[Arduino|Arduino]] ====
-==== [[Raspberry Pi|Raspberry Pi]] ====
 ----

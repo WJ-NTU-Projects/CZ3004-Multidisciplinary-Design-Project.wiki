@@ -1,6 +1,7 @@
 The Android application acts as the remote control and “mouth” for the system. It is responsible for issuing commands remotely to the Arduino and Algorithms subsystem to coordinate robot operations, and the display of messages, arena state, and images captured. The application is written in [https://kotlinlang.org Kotlin] using [https://developer.android.com/studio Android Studio].
 
-<br/>
+'''''Changelog: [[Android Changelog|Android Changelog]]'''''
+
 == User Interface ==
 [[https://github.com/101011101001010/MDP/blob/master/Wiki/Android/AndroidUI.png]]
 
@@ -10,7 +11,6 @@ The application achieves its responsibilities via a Bluetooth connection to the 
 
 [[https://github.com/101011101001010/MDP/blob/master/Wiki/Android/AndroidBluetooth.png]]
 
-<br/>
 === Bluetooth Controller ===
 The controller acts as the primary interface between the Bluetooth functionalities and the application activities. The controller exposes socket IO functionalities and handles three threads:
 
@@ -22,7 +22,6 @@ Typically, a connection is initiated from the application via the CCT. The SLT i
 
 Connection and message listening is done on separate threads to prevent the UI from locking up. The threads’ functionalities are adapted from the [https://developer.android.com/guide/topics/connectivity/bluetooth#ConnectDevices Bluetooth Android Developer Guide]. Please refer to the guide for code examples.
 
-<br/>
 === Receiving messages from various subsystems ===
 The ACT triggers a callback to the active activity whenever a message is received via the Bluetooth socket. The callback is implemented using higher-order functions in Kotlin, basically passing a function as a parameter to another function. The activity is responsible for parsing the message and acting on it.
 
@@ -51,11 +50,9 @@ try {
 }
 </source>
 
-<br/>
 === Sending messages to various subsystems ===
 Messages may be sent to any of the other subsystems via the Bluetooth Controller. Messages have a prefix denoting the target subsystem destination.
 
-<br/>
 === Automatic reconnection ===
 If a connection is terminated abruptly without user interaction, a reconnection to the last connected device is attempted automatically. This is achieved by storing the MAC address of the device when the connection was first established successfully and starting the CCT with the device parameters. The application will attempt a reconnection every 5 seconds, up to 12 times, for a total of 1 minute.
 
@@ -67,7 +64,6 @@ As the application is not to be interacted with during the leaderboard challenge
 == Arena display ==
 The arena is represented by 300 GestureImageViews contained in a GridView parent with 20 rows and 15 columns. Each view is sized equally and is relative to the display metrics of the actual device.
 
-<br/>
 === GestureImageView ===
 The GestureImageView is a custom-defined extension of ImageView that contains a GestureDetector (Android SDK built-in) allowing for a series of gestures to be detected and thus allowing interactions to be made with each grid directly:
 
@@ -76,7 +72,6 @@ The GestureImageView is a custom-defined extension of ImageView that contains a 
 * Long press
 * Fling (swipe) with velocity detection
 
-<br/>
 === Interactive display ===
 Each grid on the Arena Display may be interacted with using touch gestures to perform the following actions:
 
@@ -118,7 +113,6 @@ The gestures are handled by overriding the appropriate gesture handler methods o
 
 Updates made to the arena are sent to the Algorithms subsystem immediately if a Bluetooth connection is active. Manually plotted obstacles are sent for an update when exiting ‘Plot Mode’.
 
-<br/>
 === Synchronising with other subsystems ===
 The arena display is updated whenever an MDF string or image string is received from the Algorithms subsystem, the former of which may be requested manually by the application. The MDF string is decoded into a binary string by converting each hex character in the string into binary individually and appending them together, as the entire MDF string is too long to be converted as a whole. The image string comprises a list of image IDs and coordinates which are plotted accordingly on the arena display.
 
@@ -155,5 +149,3 @@ The following parameters are saved to preserve the arena state as much as possib
 * Start point (X, Y)
 * Waypoint (X, Y)
 * Goalpoint (X, Y)
-
-<br/>

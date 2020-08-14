@@ -146,6 +146,8 @@ The current arena state displayed may be saved via MDF string to a local Room da
 
 ''It is also the first thing (saving) we do after a leaderboard run in case someone messes up and clear the arena display on the screen '''(grey area)'''.''
 
+[[https://github.com/101011101001010/MDP/blob/master/Wiki/Android/AndroidArenaSaveLoad.png]]
+
 The following parameters are saved to preserve the arena state as much as possible:
 
 * Map descriptor
@@ -153,3 +155,5 @@ The following parameters are saved to preserve the arena state as much as possib
 * Start point (X, Y)
 * Waypoint (X, Y)
 * Goalpoint (X, Y)
+
+<br/>

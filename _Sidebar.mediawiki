@@ -1,8 +1,11 @@
 __NOTOC__
 ----
 === [[Home|Home]] ===
+==== [[Android Changelog|Android Changelog]] ====
 ----
-=== Android ===
-==== [[Android Changelog|Changelog]] ====
-==== [[Grid Map User Manual|Grid Map Manual]] ====
+=== Wiki Replica ===
+==== [[Algorithms|Algorithms]] ====
+==== [[Android|Android]] ====
+==== [[Arduino|Arduino]] ====
+==== [[Raspberry Pi|Raspberry Pi]] ====
 ----

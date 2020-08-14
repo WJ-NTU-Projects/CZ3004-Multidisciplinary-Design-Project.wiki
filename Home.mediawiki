@@ -8,6 +8,8 @@ The codes, as the repository name implies, are UNMODULAR AF, especially for Algo
 
 Many things were hacked in at the very end to "make things work". More often than not, advanced functionalities are "hard-coded in place", so whoever is using it has to dive really, really deep into the code to make changes.
 
+Please also note that codes may not conform to best practices and may not be up-to-date with current technologies, most notably for Android (no view models, navigation tree, etc.).
+
 == Wiki Index ==
 # [[Android|Android]]<br/>
 <br/>

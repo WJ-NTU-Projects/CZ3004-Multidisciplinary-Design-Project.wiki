@@ -1,6 +1,17 @@
 __NOTOC__
+Hi. This wiki is a replica of the project wiki submitted as part of the course evaluation. It includes some additional information or logs that may be beneficial to whoever is using this repository, be it as a user or developer.
+
+Link to actual project wiki (may not be accessible for external members): https://blogs.ntu.edu.sg/scemdp-1920s2-g16
+
+1. [[Home#Important Information|Important Information]]<br/>
+2. [[Home#Android|Android]]
+
+== Important Information ==
+The codes, as the repository name implies, are UNMODULAR AF, especially for Algorithms and Android. 
+
+Many things were hacked in at the very end to "make things work". More often than not, advanced functionalities are "hard-coded in place", so whoever is using it has to dive really, really deep into the code to make changes.
+
 == Android ==
 ==== [[Android Changelog|Changelog]] ====
 ==== [[Grid Map User Manual|Grid Map Manual]] ====
 <br/>
-https://blogs.ntu.edu.sg/scemdp-1920s2-g16

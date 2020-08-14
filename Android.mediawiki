@@ -46,7 +46,7 @@ fun startClient(device: BluetoothDevice, callback: (status: Status, message: Str
 // In ACT
 try {
     inputStream.read(buffer)
-    BluetoothController.callback(BluetoothController.Status.READ, buffer.toString()) // status, message <- in the first code block above
+    BluetoothController.callback(BluetoothController.Status.READ, buffer.toString()) // status, message <- return to the first code block above
 }
 </source>
 
